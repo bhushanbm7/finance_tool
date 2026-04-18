@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finance Glass — Dashboard</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="icon-btn" id="navToggle" type="button" aria-label="Toggle navigation">
+          <span aria-hidden="true">☰</span>
+        </button>
+
+        <div class="brand">
+          <div class="logo" aria-hidden="true">FG</div>
+          <div>
+            <div class="title">Finance Glass</div>
+            <div class="subtitle">Track • Plan (Supabase)</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="user-pill" id="userPill">
+            <span class="user-email" id="userEmail"></span>
+            <button class="btn btn-ghost" id="logoutBtn" type="button">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <aside class="sidebar" id="sidebar" aria-label="Primary">
+        <nav class="nav">
+          <a class="nav-item" href="#/dashboard" data-route="dashboard">
+            <span class="nav-icon" aria-hidden="true">📊</span>
+            <span>Dashboard</span>
+          </a>
+          <a class="nav-item" href="#/expenses" data-route="expenses">
+            <span class="nav-icon" aria-hidden="true">🧾</span>
+            <span>Expenses</span>
+          </a>
+          <a class="nav-item" href="#/sip" data-route="sip">
+            <span class="nav-icon" aria-hidden="true">📈</span>
+            <span>SIP</span>
+          </a>
+          <a class="nav-item" href="#/emi" data-route="emi">
+            <span class="nav-icon" aria-hidden="true">🏦</span>
+            <span>EMI</span>
+          </a>
+          <a class="nav-item" href="#/about-sip" data-route="about-sip">
+            <span class="nav-icon" aria-hidden="true">ℹ️</span>
+            <span>About SIP</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-foot muted tiny">
+          Built with HTML/CSS/JS + Supabase. Data is secured by RLS.
+        </div>
+      </aside>
+
+      <main class="main" id="main">
+        <section class="page-stack" id="appSection">
+          <section class="page" id="page-dashboard" data-page="dashboard"></section>
+          <section class="page" id="page-expenses" data-page="expenses" hidden></section>
+          <section class="page" id="page-sip" data-page="sip" hidden></section>
+          <section class="page" id="page-emi" data-page="emi" hidden></section>
+          <section class="page" id="page-about-sip" data-page="about-sip" hidden></section>
+        </section>
+      </main>
+    </div>
+
+    <!-- Chart.js (static-site friendly) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
+

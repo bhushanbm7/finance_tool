@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Finance Glass — Login</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell auth-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">FG</div>
+          <div>
+            <div class="title">Finance Glass</div>
+            <div class="subtitle">Track • Plan (Supabase)</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="auth-layout">
+          <section class="auth-hero">
+            <div class="auth-hero-inner">
+              <h1 class="auth-headline">Your money, crystal clear.</h1>
+              <p class="muted auth-subhead">
+                Track expenses with categories, view a monthly dashboard, and run SIP/EMI calculations — in one calm,
+                glassy workspace.
+              </p>
+
+              <div class="auth-feature-grid">
+                <div class="card auth-feature">
+                  <div class="auth-feature-title">Dashboard</div>
+                  <div class="muted tiny">Monthly trends + category insights</div>
+                </div>
+                <div class="card auth-feature">
+                  <div class="auth-feature-title">Categories</div>
+                  <div class="muted tiny">Fast entry, easy filtering</div>
+                </div>
+                <div class="card auth-feature">
+                  <div class="auth-feature-title">Calculators</div>
+                  <div class="muted tiny">SIP growth + EMI schedule</div>
+                </div>
+              </div>
+
+              <div class="auth-badges">
+                <span class="pill tiny">No build tools</span>
+                <span class="pill tiny">Supabase Auth</span>
+                <span class="pill tiny">RLS-secured data</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card auth-card" id="authCard">
+            <div class="auth-card-top">
+              <div>
+                <h2>Welcome back</h2>
+                <p class="muted tiny">Log in to open your dashboard. New here? Create an account in seconds.</p>
+              </div>
+              <span class="pill tiny">Secure</span>
+            </div>
+
+            <form class="grid" id="authForm">
+              <label class="field">
+                <span>Email</span>
+                <input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </label>
+
+              <label class="field">
+                <span>Password</span>
+                <div class="input-group">
+                  <input
+                    id="authPassword"
+                    type="password"
+                    autocomplete="current-password"
+                    minlength="6"
+                    placeholder="••••••••"
+                    required
+                  />
+                  <button class="input-addon" id="togglePassword" type="button" aria-label="Show password">
+                    Show
+                  </button>
+                </div>
+                <span class="hint">Minimum 6 characters</span>
+              </label>
+
+              <div class="row row-space">
+                <label class="check">
+                  <input id="rememberMe" type="checkbox" />
+                  <span class="tiny muted">Remember email on this device</span>
+                </label>
+                <span class="tiny muted">Tip: press Enter to login</span>
+              </div>
+
+              <button class="btn btn-primary" id="loginBtn" type="submit">Login</button>
+              <button class="btn" id="signupBtn" type="button">Create account</button>
+
+              <div class="alert" id="authAlert" hidden></div>
+            </form>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./assets/login.js"></script>
+  </body>
+</html>
+
